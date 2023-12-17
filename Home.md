@@ -39,7 +39,7 @@ Example:
 
 `write-pslog -OutStream Warning -Message "This is, your warning.  4 minute, warning."`
 
-The above will write both out to your console, as well as the log file ONLY if the LogLevel is `Warning` or greater.  If you have `Error` set as your log level there will be no output for any `warning`,`information`,`verbose`, or `debug`, nor will anything write to the logfile.
+The above will write both out to your console, as well as the log file ONLY if the LogLevel is `Warning` or greater.  If you have `Error` set as your log level there will be no output for any `warning`,`information`,`verbose`, or `debug`, nor will anything write to the logfile from these output streams.  Only `error` logs will output in this case.  This gives the user control as to how granular of logs they want written, and the ability to change the level of logging if desired.
 
 ![image](https://user-images.githubusercontent.com/15183512/230687581-332ad746-63c4-486b-82d6-afb7ea811e45.png)
 
