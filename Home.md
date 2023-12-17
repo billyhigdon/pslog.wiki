@@ -37,7 +37,7 @@ You can use the `write-pslog` cmdlet to write your logs.
 
 Example:
 
-`write-pslog -OutStream Warning -Message "This is, your warning.  4 minute, warning."
+`write-pslog -OutStream Warning -Message "This is, your warning.  4 minute, warning."`
 
 The above will write both out to your console, as well as the log file ONLY if the LogLevel is `Warning` or greater.  If you have `Error` set as your log level there will be no output, nor will anything write to the logfile.
 
