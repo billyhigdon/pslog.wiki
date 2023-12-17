@@ -1,6 +1,6 @@
 # pslog
 
-`pslog` was created as a way to consolidate the different output streams PowerShell offers along with the `out-file` functionality.  It provides an easy, streamlined approach with only a few cmdlets necessary to output any output stream to a file, along with directing that output to your terminal as well.
+`pslog` was created as a way to consolidate the different output streams PowerShell offers along with the `add-content` functionality for writing to files.  It provides an easy, streamlined approach with only a few cmdlets necessary to output any output stream to a file, along with directing that output to your terminal as well.
 
 ### How it Works
  
